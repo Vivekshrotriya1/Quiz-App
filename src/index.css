@@ -1,0 +1,225 @@
+:root {
+  --bg: #0f1724;
+  --card: #0b1220;
+  --accent: #6ee7b7;
+  --muted: #94a3b8;
+  --glass: rgba(255, 255, 255, 0.03);
+  --card-radius: 14px;
+  font-family: Inter, Roboto, system-ui, -apple-system, 'Segoe UI', 'Helvetica', 'Arial';
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(180deg, #071024 0%, #071c2b 100%);
+  color: #e6eef8;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Header with logo */
+.app-header {
+  width: 100%;
+  max-width: 900px;
+
+  margin: 32px auto 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.logo {
+  width: 60px;
+  height: 60px;
+  border-radius: 10px;
+  filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.6));
+}
+
+/* Container for pages */
+.container {
+  width: 100%;
+  max-width: 900px;
+  padding: 24px;
+}
+
+/* Card styling */
+.card {
+  background: var(--card);
+  border-radius: var(--card-radius);
+  padding: 28px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.6);
+  margin-bottom: 24px;
+}
+
+/* Home CTA section */
+.home-cta {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 24px;
+}
+
+/* Buttons */
+.btn {
+  padding: 12px 20px;
+  border-radius: 12px;
+  background: linear-gradient(90deg, var(--accent), #60a5fa);
+  color: #042029;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+  min-width: 120px;
+}
+
+.btn:hover {
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+.btn:active {
+  transform: translateY(2px) scale(.98);
+}
+
+/* Grid utility */
+.grid {
+  display: grid;
+  gap: 16px;
+}
+
+/* Progress bar */
+.progress {
+  height: 12px;
+  margin: 20px 0;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.progress > i {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent), #60a5fa);
+  width: 0%;
+  transition: width .35s ease;
+}
+
+/* Question card */
+.question {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 24px;
+}
+/* Question text white */
+.question h3,
+.question-text {
+  color: #ffffff;
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+
+.options {
+  display: grid;
+  gap: 14px;
+}
+
+.option {
+  padding: 14px;
+  border-radius: 12px;
+  background: white;
+  cursor: pointer;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  transition: transform .12s ease, box-shadow .12s ease, background .12s ease;
+}
+
+.option:hover {
+  transform: translateY(-3px);
+}
+
+.option.selected {
+  background: linear-gradient(90deg, rgba(110, 231, 183, 0.12), rgba(96, 165, 250, 0.12));
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(110, 231, 183, 0.18);
+  outline: 2px solid rgba(110, 231, 183, 0.06);
+}
+
+/* Timer section */
+.timer {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin: 20px 0;
+}
+
+.timer-bar {
+  flex: 1;
+  height: 10px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.timer-bar > b {
+  display: block;
+  height: 100%;
+  width: 100%;
+  transition: width 1s linear;
+  background: linear-gradient(90deg, #f97316, #ef4444);
+}
+
+/* Small text */
+.small {
+  font-size: 0.95rem;
+  color: var(--muted);
+  margin-top: 4px;
+  margin-bottom: 4px;
+}
+
+/* Results page */
+.result-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 14px 0;
+  margin: 8px 0;
+}
+
+.correct {
+  color: #34d399;
+}
+
+.incorrect {
+  color: #fb7185;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .app-header {
+    height: auto;
+    margin: 16px auto;
+  }
+
+  .app-header h1 {
+    font-size: 1.25rem;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  .btn {
+    min-width: auto;
+    width: 100%;
+  }
+}

@@ -1,0 +1,196 @@
+[
+  {
+    "id": 1,
+    "question": "What does HTML stand for?",
+    "options": ["HyperText Markup Language", "HighText Machine Language", "Hyperlink and Text Mark Language", "Home Tool Markup Language"],
+    "answer": "HyperText Markup Language",
+    "difficulty": "easy"
+  },
+
+
+
+  {
+    "id": 4,
+    "question": "Which attribute specifies a unique identifier for an HTML element?",
+    "options": ["class", "id", "name", "style"],
+    "answer": "id",
+    "difficulty": "easy"
+  },
+  
+  {
+    "id": 6,
+    "question": "In CSS, which property is used to change text color?",
+    "options": ["background-color", "font-color", "text-color", "color"],
+    "answer": "color",
+    "difficulty": "easy"
+  },
+  {
+    "id": 7,
+    "question": "Which CSS property is used to change the background of an element?",
+    "options": ["background-color", "color", "bgcolor", "background-style"],
+    "answer": "background-color",
+    "difficulty": "easy"
+  },
+  {
+    "id": 8,
+    "question": "Which symbol is used to select an id in CSS?",
+    "options": [".", "#", "*", "&"],
+    "answer": "#",
+    "difficulty": "easy"
+  },
+  {
+    "id": 9,
+    "question": "Which property is used to control layout direction in flexbox?",
+    "options": ["flex-direction", "direction", "layout", "flow"],
+    "answer": "flex-direction",
+    "difficulty": "medium"
+  },
+  {
+    "id": 10,
+    "question": "Which CSS property makes text bold?",
+    "options": ["font-weight", "text-style", "font-bold", "bold"],
+    "answer": "font-weight",
+    "difficulty": "easy"
+  },
+  {
+    "id": 11,
+    "question": "Which language runs inside a web browser?",
+    "options": ["Python", "C++", "JavaScript", "Java"],
+    "answer": "JavaScript",
+    "difficulty": "easy"
+  },
+  {
+  "id": 12,
+  "question": "Which keyword is used to declare a variable in JavaScript?",
+  "options": ["var", "let", "const", "All of the above"],
+  "answer": "All of the above",
+  "difficulty": "easy"
+}
+,
+  {
+    "id": 13,
+    "question": "Which keyword is used to declare a constant in JavaScript?",
+    "options": ["let", "const", "var", "static"],
+    "answer": "const",
+    "difficulty": "easy"
+  },
+  {
+    "id": 14,
+    "question": "Which method converts a JSON string into a JavaScript object?",
+    "options": ["JSON.parse()", "JSON.stringify()", "JSON.toObject()", "JSON.convert()"],
+    "answer": "JSON.parse()",
+    "difficulty": "easy"
+  },
+  {
+    "id": 15,
+    "question": "Which operator is used to check equality without type conversion in JavaScript?",
+    "options": ["==", "===", "!=", "!=="],
+    "answer": "===",
+    "difficulty": "medium"
+  },
+  {
+    "id": 16,
+    "question": "Which function is used to print something to the console in JavaScript?",
+    "options": ["console.print()", "log()", "console.log()", "print()"],
+    "answer": "console.log()",
+    "difficulty": "easy"
+  },
+  {
+    "id": 17,
+    "question": "Which built-in method is used to join all elements of an array into a string?",
+    "options": ["concat()", "join()", "push()", "map()"],
+    "answer": "join()",
+    "difficulty": "medium"
+  },
+  {
+    "id": 18,
+    "question": "Which JavaScript function is used to delay execution of code?",
+    "options": ["setTimeout()", "setInterval()", "delay()", "wait()"],
+    "answer": "setTimeout()",
+    "difficulty": "medium"
+  },
+  {
+    "id": 19,
+    "question": "Which keyword is used to define an asynchronous function in JavaScript?",
+    "options": ["async", "await", "defer", "promise"],
+    "answer": "async",
+    "difficulty": "medium"
+  },
+  {
+    "id": 20,
+    "question": "Which company developed JavaScript?",
+    "options": ["Netscape", "Google", "Microsoft", "Oracle"],
+    "answer": "Netscape",
+    "difficulty": "medium"
+  },
+  {
+    "id": 21,
+    "question": "Which company developed React?",
+    "options": ["Google", "Facebook", "Microsoft", "Twitter"],
+    "answer": "Facebook",
+    "difficulty": "medium"
+  },
+  {
+    "id": 22,
+    "question": "Which hook is used for state management in React functional components?",
+    "options": ["useEffect", "useState", "useReducer", "useMemo"],
+    "answer": "useState",
+    "difficulty": "easy"
+  },
+  {
+    "id": 23,
+    "question": "Which hook lets you perform side effects in React?",
+    "options": ["useState", "useEffect", "useRef", "useMemo"],
+    "answer": "useEffect",
+    "difficulty": "medium"
+  },
+  {
+    "id": 24,
+    "question": "What is returned by default from a React component?",
+    "options": ["HTML", "JSX", "DOM Node", "String"],
+    "answer": "JSX",
+    "difficulty": "easy"
+  },
+  {
+    "id": 25,
+    "question": "What is the correct way to pass data from parent to child in React?",
+    "options": ["state", "props", "context", "hooks"],
+    "answer": "props",
+    "difficulty": "medium"
+  },
+  {
+    "id": 26,
+    "question": "Which hook is used to store a mutable reference in React?",
+    "options": ["useMemo", "useRef", "useCallback", "useEffect"],
+    "answer": "useRef",
+    "difficulty": "medium"
+  },
+  {
+    "id": 27,
+    "question": "Which React method is used to update state in class components?",
+    "options": ["updateState()", "setState()", "changeState()", "state()"],
+    "answer": "setState()",
+    "difficulty": "medium"
+  },
+  {
+    "id": 28,
+    "question": "Which of these is NOT a React feature?",
+    "options": ["Virtual DOM", "JSX", "Two-way data binding by default", "Component-based"],
+    "answer": "Two-way data binding by default",
+    "difficulty": "medium"
+  },
+  {
+    "id": 29,
+    "question": "In React, which hook is used for performance optimization by memoizing values?",
+    "options": ["useEffect", "useRef", "useMemo", "useState"],
+    "answer": "useMemo",
+    "difficulty": "medium"
+  },
+  {
+    "id": 30,
+    "question": "Which hook is used to memoize functions in React?",
+    "options": ["useMemo", "useCallback", "useRef", "useReducer"],
+    "answer": "useCallback",
+    "difficulty": "medium"
+  }
+]
