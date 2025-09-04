@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Vivekshrotriya1/quiz-app/static/css/main.b439de73.css",
+    "main.js": "/Vivekshrotriya1/quiz-app/static/js/main.533b2ec5.js",
+    "index.html": "/Vivekshrotriya1/quiz-app/index.html",
+    "main.b439de73.css.map": "/Vivekshrotriya1/quiz-app/static/css/main.b439de73.css.map",
+    "main.533b2ec5.js.map": "/Vivekshrotriya1/quiz-app/static/js/main.533b2ec5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b439de73.css",
+    "static/js/main.533b2ec5.js"
+  ]
+}
